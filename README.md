@@ -2,6 +2,8 @@
 
 **[🌐 View Live Demo](https://kashaf-shaikh.github.io/omnifood-kashaf/)**
 
+> **Note:** If Chrome shows a **"Dangerous site"** warning, you can click **"Details" → "Visit this unsafe site"** to view my project. This is a **frontend practice project**, not an official Amazon website.
+
 A responsive food delivery website built using HTML, CSS, and JavaScript as part of my frontend development learning journey.
 
 ## About the Project
