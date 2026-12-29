@@ -1,6 +1,6 @@
 # Omnifood – Responsive Food Delivery Website
 
-**[🌐 View Live Demo](https://kashaf-shaikh.github.io/omnifood-kashaf/)**
+**[🌐 View Live Demo](https://omnifood-kashaf.netlify.app/)**
 
 A responsive food delivery website built using HTML, CSS, and JavaScript as part of my frontend development learning journey.
 
